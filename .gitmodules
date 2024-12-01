@@ -1,0 +1,9 @@
+[submodule "laravel-backend"]
+	path = laravel-backend
+	url = https://github.com/toluwagbemiga/laravel-url-shortener.git
+[submodule "nestjs-backend"]
+	path = nestjs-backend
+	url = https://github.com/toluwagbemiga/nestjs-url-shortener.git
+[submodule "react-frontend"]
+	path = react-frontend
+	url = https://github.com/toluwagbemiga/react-url-shortener.git
