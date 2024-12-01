@@ -6,4 +6,4 @@
 	url = https://github.com/toluwagbemiga/nestjs-url-shortener.git
 [submodule "react-frontend"]
 	path = react-frontend
-	url = https://github.com/toluwagbemiga/react-url-shortener.git
+	url = https://github.com/toluwagbemiga/react-url-shortener-frontend.git
