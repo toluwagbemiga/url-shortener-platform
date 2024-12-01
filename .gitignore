@@ -37,3 +37,8 @@ Thumbs.db
 # Temporary files
 tmp/
 temp/
+
+# Project-specific exclusions
+BACKEND_PORTFOLIO_ROADMAP.md
+DEPLOYMENT_SUMMARY.md
+email-marketing-platform/
